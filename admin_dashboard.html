@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h2>Admin Dashboard</h2>
+  <a href="logout.php">Logout</a>
+
+  <h3>Add Room</h3>
+  <form method="POST" action="add_room.php">
+    <input type="text" name="room_name" placeholder="Room Name" required>
+    <input type="number" name="capacity" placeholder="Capacity" required>
+    <button type="submit">Add Room</button>
+  </form>
+
+  <h3>Add Exam</h3>
+  <form method="POST" action="add_exam.php">
+    <input type="text" name="subject" placeholder="Subject" required>
+    <input type="date" name="date" required>
+    <input type="time" name="time" required>
+    <input type="number" name="room_id" placeholder="Room ID" required>
+    <button type="submit">Add Exam</button>
+  </form>
+
+  <h3>Allocate Seat</h3>
+  <form method="POST" action="allocate_seat.php">
+    <input type="number" name="student_id" placeholder="Student ID" required>
+    <input type="number" name="exam_id" placeholder="Exam ID" required>
+    <input type="number" name="seat_number" placeholder="Seat Number" required>
+    <button type="submit">Allocate Seat</button>
+  </form>
+</body>
+</html>
